@@ -65,7 +65,7 @@ An interactive dashboard analysing business performance from 2017 to 2019.
 
 ## 📷 Dashboard Preview
 
-![Sales Analytics Dashboard](./SALES_ANALYTICS_Dashboard/Screenshot%202026-11-26%20121952.png)
+![Sales Analytics Dashboard](./SALES_ANALYTICS_Dashboard/Screenshot%2026-11-30%142821.png)
 
 🔗 **[View Sales Analytics Project on GitHub](https://github.com/SuryaPrakash10832/Sales-Analytics-Dashboard)**
 
