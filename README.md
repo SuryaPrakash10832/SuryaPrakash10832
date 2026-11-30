@@ -123,8 +123,9 @@ An interactive dashboard exploring Netflix movies and TV shows, including rating
 
 ---
 
-## 📜 Certifications
+## 📜 Certifications & Professional Training
 
+- **Data Analytics MasterClass** — NoviTech R&D Private Limited.
 - Prompt Engineering Applications — Simplilearn.
 - AI Tools Skill Up — GeeksforGeeks.
 - AI Tools & Claude Workshop — be10x.
