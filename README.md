@@ -14,6 +14,9 @@
   <a href="mailto:suryaprakashyadavparisha@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
+  <a href="https://suryaprakash10832.github.io/Data-Analytics-Portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
 </p>
 
 ---
@@ -134,6 +137,7 @@ An interactive dashboard exploring Netflix movies and TV shows, including rating
 
 ## 🤝 Connect With Me
 
+- 🌐 **Portfolio:** [Visit My Portfolio](https://suryaprakash10832.github.io/Data-Analytics-Portfolio/)
 - 📧 **Email:** [suryaprakashyadavparisha@gmail.com](mailto:suryaprakashyadavparisha@gmail.com)
 - 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/parisha-surya-prakash-yadav-10832pspy/)
 - 🐙 **GitHub:** [SuryaPrakash10832](https://github.com/SuryaPrakash10832)
